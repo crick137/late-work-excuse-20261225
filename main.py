@@ -16,6 +16,7 @@ EXCUSE = (
 
 
 def main():
+    # Gate rules: UTF-8, exactly one line, 1-140 characters.
     assert "\n" not in EXCUSE, "excuse must be a single line"
     assert 0 < len(EXCUSE) <= 140, f"excuse is {len(EXCUSE)} chars, limit 140"
     print(EXCUSE)
